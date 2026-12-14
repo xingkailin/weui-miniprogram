@@ -63,7 +63,7 @@
     "gulp-less": "^4.0.1",
     "gulp-rename": "^1.4.0",
     "gulp-sourcemaps": "^2.6.5",
-    "jest": "^25.5.4",
+    "jest": "^30.5.2",
     "jsdom": "^16.2.2",
     "miniprogram-api-typings": "^2.6.5",
     "miniprogram-simulate": "^1.5.8",
